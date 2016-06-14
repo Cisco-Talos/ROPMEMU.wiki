@@ -11,5 +11,5 @@ to setup a debugging environment and install/use the GDB plugins to aid the anal
 * Tutorial:
     * [ropemu](https://github.com/vrtadmin/ROPMEMU/wiki/Tutorial---ropemu)
     * [unchain](https://github.com/vrtadmin/ROPMEMU/wiki/Tutorial-unchain)
-    * [utils](https://github.com.com/vrtadmin/ROPMEMU/wiki/Tutorial-utils)
+    * [utils](https://github.com/vrtadmin/ROPMEMU/wiki/Tutorial-utils)
 * [Debugging](https://github.com/vrtadmin/ROPMEMU/wiki/Debugging)
